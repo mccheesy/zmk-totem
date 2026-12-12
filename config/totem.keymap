@@ -117,10 +117,11 @@
             flavor = "tap-preferred";
         };
 
+        // Tap: num_word | double-tap: sticky num-layer
         numd: num_dance {
             compatible = "zmk,behavior-tap-dance";
             display-name = "Num Dance";
-            bindings = <&sl 2>, <&num_word 2>;
+            bindings = <&num_word 3>, <&sl 3>;
 
             #binding-cells = <0>;
             tapping-term-ms = <200>;
@@ -128,7 +129,6 @@
 
         // Tap: num_word | double-tap: sticky num-layer | hold: num-layer
         // see: https://github.com/urob/zmk-config/config/base.keymap:116-121
-
         mnum: magic_num {
             compatible = "zmk,behavior-hold-tap";
             display-name = "Magic Number Layer-Tap";
@@ -151,7 +151,7 @@
 
         mshft: magic_shift {
             compatible = "zmk,behavior-hold-tap";
-            display-name = "Magic Shift";
+            display-name = "Magic Shift Layer-Tap";
             bindings = <&shft_cpwd>, <&kp>;
 
             #binding-cells = <2>;
@@ -172,38 +172,6 @@
         space_sentence: space_sentence {
             compatible = "zmk,behavior-mod-morph";
             bindings = <&kp SPACE>, <&sentence>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        mm_cq: mod_morph_comma_qmark {
-            compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp COMMA>, <&kp QMARK>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        mm_de: mod_morph_dot_excl {
-            compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp DOT>, <&kp EXCL>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        mm_ft: mod_morph_fslh_tilde {
-            compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp FSLH>, <&kp TILDE>;
-
-            #binding-cells = <0>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        mm_sc: mod_morph_semi_colon {
-            compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp SEMI>, <&kp COLON>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -341,7 +309,7 @@
         };
 
         rt5 {
-            bindings = <&none>;
+            bindings = <&kp AMPS>;
             key-positions = <9 19>;
         };
 
@@ -351,42 +319,42 @@
         };
 
         lb4 {
-            bindings = <&kp GRAVE>;
+            bindings = <&kp CARET>;
             key-positions = <11 22>;
         };
 
         lb3 {
-            bindings = <&kp SEMI>;
+            bindings = <&as_ht AT STAR>;
             key-positions = <12 23>;
         };
 
         lb2 {
-            bindings = <&kp BSLH>;
+            bindings = <&as_ht HASH PIPE>;
             key-positions = <13 24>;
         };
 
         lb1 {
-            bindings = <&kp UNDER>;
+            bindings = <&as PLUS>;
             key-positions = <14 25>;
         };
 
         rb1 {
-            bindings = <&kp MINUS>;
+            bindings = <&as MINUS>;
             key-positions = <26 15>;
         };
 
         rb2 {
-            bindings = <&kp FSLH>;
+            bindings = <&as GRAVE>;
             key-positions = <16 27>;
         };
 
         rb3 {
-            bindings = <&kp COLON>;
+            bindings = <&as_ht SEMI COLON>;
             key-positions = <17 28>;
         };
 
         rb4 {
-            bindings = <&kp TILDE>;
+            bindings = <&kp DLLR>;
             key-positions = <18 29>;
         };
 
@@ -405,31 +373,31 @@
             key-positions = <16 18>;
         };
 
-        nav {
-            bindings = <&to 1>;
-            key-positions = <1 2 3>;
-        };
-
-        num {
-            bindings = <&mnum 2 0>;
-            key-positions = <1 3>;
-        };
-
-        fun {
-            bindings = <&sl 3>;
-            key-positions = <6 8>;
-        };
-
-        base {
+        cmak {
             bindings = <&to 0>;
-            key-positions = <22 23 24>;
+            key-positions = <22 24>;
 			layers = <1 2 3 4>;
         };
 
         qwty {
-            bindings = <&to 4>;
-            key-positions = <22 23 24>;
+            bindings = <&to 1>;
+            key-positions = <22 24>;
 			layers = <0>;
+        };
+
+        nav {
+            bindings = <&to 2>;
+            key-positions = <1 2 3>;
+        };
+
+        num {
+            bindings = <&to 3>;
+            key-positions = <1 3>;
+        };
+
+        fun {
+            bindings = <&sl 4>;
+            key-positions = <6 8>;
         };
 
         esc {
@@ -441,53 +409,53 @@
     keymap {
         compatible = "zmk,keymap";
 
-        base {
-            display-name = "base";
+        colemak {
+            display-name = "colemak";
             bindings = <
-       &kp Q        &kp W        &kp F         &kp P          &kp B           &kp J         &kp L          &kp U               &kp Y            &as SQT
-       &hml LGUI A  &hml LALT R  &kp S         &hll 1 T       &kp G           &kp M         &kp N          &kp E               &hmr LALT I      &hmr RGUI O
-&none  &kp Z        &kp X        &kp C         &kp D          &kp V           &kp K         &kp H          &as_ht QMARK COMMA  &as_ht EXCL DOT  &mnum 2 0    &none
-                                 &mt LALT ESC  &h_sp LCTRL 0  &mshft 0 TAB    &mshft 0 RET  &h_bs RCTRL 0  &mt LALT DEL
+       &kp Q        &kp W        &kp F         &kp P            &kp B         &kp J         &kp L           &kp U               &kp Y            &as SQT
+       &hml LGUI A  &hml LALT R  &kp S         &hll 2 T         &kp G         &kp M         &hlr 3 N        &kp E               &hmr LALT I      &hmr RGUI O
+&none  &kp Z        &kp X        &kp C         &kp D            &kp V         &kp K         &kp H           &as_ht QMARK COMMA  &as_ht EXCL DOT  &as_ht BSLH FSLH  &none
+                                 &mt LALT ESC  &mt LCTRL SPACE  &mshft 0 TAB  &mshft 0 RET  &mt RCTRL BSPC  &mt LALT DEL
+            >;
+        };
+
+    	qwty {
+            display-name = "qwerty";
+            bindings = <
+        &kp Q  &kp W  &kp E  &kp R     &kp T   &kp Y   &kp U     &kp I               &kp O            &kp P
+        &kp A  &kp S  &kp D  &hll 2 F  &kp G   &kp H   &hlr 3 J  &kp K               &kp L            &as SQT
+&none   &kp Z  &kp X  &kp C  &kp V     &kp B   &kp N   &kp M     &as_ht QMARK COMMA  &as_ht EXCL DOT  &as_ht BSLH FSLH  &none 
+                             &trans    &trans  &trans  &trans    &trans              &trans
             >;
         };
 
         navigation {
-            display-name = "nav";
+            display-name = "navigation";
             bindings = <
-        &trans    &sk LS(TAB)  &swpr        &trans     &trans    &kp HOME   &kp PG_DN      &kp PG_UP  &kp END    &kp INS
-        &sk LGUI  &sk LALT     &sk LCTRL    &sk LSHFT  &trans    &kp LEFT   &kp DOWN       &kp UP     &kp RIGHT  &trans
-&trans  &trans    &trans       &trans       &trans     &trans    &kp PSCRN  &kp LC(PSCRN)  &trans     &trans     &trans   &trans
+        &none     &sk LS(TAB)  &swpr        &none      &none     &kp HOME   &kp PG_DN      &kp PG_UP  &kp END    &kp INS
+        &sk LGUI  &sk LALT     &sk LCTRL    &sk LSHFT  &none     &kp LEFT   &kp DOWN       &kp UP     &kp RIGHT  &none
+&none   &none     &none        &none        &none      &none     &kp PSCRN  &kp LC(PSCRN)  &none      &none      &none    &none
                                &trans       &trans     &trans    &trans     &trans         &trans
             >;
         };
 
         number {
-            display-name = "num";
+            display-name = "number";
             bindings = <
-        &trans           &kp FSLH  &kp PLUS  &kp EQUAL       &trans            &trans  &trans     &trans     &trans    &trans
-        &as_ht GRAVE N1  &as N2    &as N3    &as N4          &as N5            &trans  &sk RSHFT  &sk RCTRL  &sk LALT  &sk RGUI
-&trans  &as N6           &as N7    &as N8    &as_ht BSLH N9  &as_ht PIPE N0    &trans  &trans     &trans     &trans    &trans    &trans
-                                   &trans    &trans          &trans            &trans  &trans     &trans
+        &none   &kp FSLH  &kp PLUS  &kp EQUAL  &none   &none   &none      &swpr      &kp LS(TAB)  &none 
+        &kp N1  &kp N2    &kp N3    &kp N4     &kp N5  &none   &sk RSHFT  &sk RCTRL  &sk LALT     &sk RGUI
+&none   &kp N6  &kp N7    &kp N8    &kp N9     &kp N0  &none   &none      &none      &none        &none     &none 
+                          &trans    &trans     &trans  &trans  &trans     &trans
             >;
         };
 
         function {
-            display-name = "fun";
+            display-name = "function";
             bindings = <
         &kp F11  &kp F12  &kp F13  &kp F14  &kp F15    &bt BT_SEL 0   &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-        &kp F1   &kp F2   &kp F3   &kp F4   &kp F5     &trans         &sk RSHFT     &sk RCTRL     &sk LALT      &sk RGUI
-&trans  &kp F6   &kp F7   &kp F8   &kp F9   &kp F10    &btclr_ht 0 0  &trans        &trans        &trans        &trans        &trans
+        &kp F1   &kp F2   &kp F3   &kp F4   &kp F5     &none          &sk RSHFT     &sk RCTRL     &sk LALT      &sk RGUI
+&none   &kp F6   &kp F7   &kp F8   &kp F9   &kp F10    &btclr_ht 0 0  &none         &none         &none         &none         &none
                           &trans   &trans   &trans     &trans         &trans        &trans
-            >;
-        };
-
-    	qwerty {
-            display-name = "qwerty";
-            bindings = <
-        &kp Q  &kp W  &kp E         &kp R          &kp T           &kp Y         &kp U          &kp I         &kp O   &kp P
-        &kp A  &kp S  &kp D         &kp F          &kp G           &kp H         &kp J          &kp K         &kp L   &kp SQT
-&trans  &kp Z  &kp X  &kp C         &kp V          &kp B           &kp N         &kp M          &mm_cq        &mm_de  &mnum 2 0    &trans
-                      &mt LALT ESC  &h_sp LCTRL 0  &mshft 0 TAB    &mshft 0 RET  &h_bs RCTRL 0  &mt LALT DEL
             >;
         };
     };
