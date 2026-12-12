@@ -1,0 +1,256 @@
+layout: {zmk_keyboard: totem}
+layers:
+  colemak:
+  - Q
+  - W
+  - F
+  - P
+  - B
+  - J
+  - L
+  - U
+  - Y
+  - '&as SQT'
+  - {t: A, h: LGUI}
+  - {t: R, h: LALT}
+  - S
+  - {t: T, h: navigation}
+  - G
+  - M
+  - {t: N, h: number}
+  - E
+  - {t: I, h: LALT}
+  - {t: O, h: RGUI}
+  - ''
+  - Z
+  - X
+  - C
+  - D
+  - V
+  - K
+  - H
+  - {t: ',', h: '&sh QMARK'}
+  - {t: ., h: '&sh EXCL'}
+  - {t: /, h: '&sh BSLH'}
+  - ''
+  - {t: ESC, h: LALT}
+  - {t: SPACE, h: LCTRL}
+  - {t: TAB, h: LSHFT}
+  - {t: RET, h: LSHFT}
+  - {t: BSPC, h: RCTRL}
+  - {t: DEL, h: LALT}
+  qwerty:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - S
+  - D
+  - {t: F, h: navigation}
+  - G
+  - H
+  - {t: J, h: number}
+  - K
+  - L
+  - '&as SQT'
+  - ''
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - {t: ',', h: '&sh QMARK'}
+  - {t: ., h: '&sh EXCL'}
+  - {t: /, h: '&sh BSLH'}
+  - ''
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  navigation:
+  - ''
+  - {t: Sft+TAB, h: '$$mdi:gesture-tap-hold$$'}
+  - '&swpr'
+  - ''
+  - ''
+  - HOME
+  - PG DN
+  - PG UP
+  - END
+  - INS
+  - {t: LGUI, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: LALT, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: LCTRL, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: LSHFT, h: '$$mdi:gesture-tap-hold$$', type: held}
+  - ''
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PSCRN
+  - Ctl+PSCRN
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  number:
+  - ''
+  - /
+  - +
+  - '='
+  - ''
+  - ''
+  - ''
+  - '&swpr'
+  - Sft+TAB
+  - ''
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - ''
+  - {t: RSHFT, h: '$$mdi:gesture-tap-hold$$', type: held}
+  - {t: RCTRL, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: LALT, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: RGUI, h: '$$mdi:gesture-tap-hold$$'}
+  - ''
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  function:
+  - F11
+  - F12
+  - F13
+  - F14
+  - F15
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1', type: held}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3', type: held}
+  - {t: BT, h: '4'}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - ''
+  - {t: RSHFT, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: RCTRL, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: LALT, h: '$$mdi:gesture-tap-hold$$'}
+  - {t: RGUI, h: '$$mdi:gesture-tap-hold$$'}
+  - ''
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - {t: '&btclr', h: '&btclrall'}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+combos:
+- p: [0, 10]
+  k: ESC
+- p: [1, 11]
+  k: '{'
+- p: [2, 12]
+  k: '['
+- p: [3, 13]
+  k: (
+- p: [4, 14]
+  k: <
+- p: [5, 15]
+  k: '>'
+- p: [6, 16]
+  k: )
+- p: [7, 17]
+  k: ']'
+- p: [18, 8]
+  k: '}'
+- p: [9, 19]
+  k: '&'
+- p: [10, 21]
+  k: ''
+- p: [11, 22]
+  k: ^
+- p: [12, 23]
+  k: {t: '*', h: '&sh AT'}
+- p: [13, 24]
+  k: {t: '|', h: '&sh HASH'}
+- p: [14, 25]
+  k: '&as PLUS'
+- p: [26, 15]
+  k: '&as MINUS'
+- p: [16, 27]
+  k: '&as GRAVE'
+- p: [17, 28]
+  k: {t: ':', h: '&sh SEMI'}
+- p: [18, 29]
+  k: $
+- p: [19, 30]
+  k: ''
+- p: [13, 11]
+  k: Gui+SPACE
+- p: [16, 18]
+  k: Gui+SPACE
+- p: [22, 24]
+  k: {t: colemak, h: toggle}
+  l: [qwerty, navigation, number, function]
+- p: [22, 24]
+  k: {t: qwerty, h: toggle}
+  l: [colemak]
+- p: [1, 2, 3]
+  k: {t: navigation, h: toggle}
+- p: [1, 3]
+  k: {t: number, h: toggle}
+- p: [6, 8]
+  k: {t: function, h: '$$mdi:gesture-tap-hold$$'}
+- p: [11, 12, 13]
+  k: ESC
